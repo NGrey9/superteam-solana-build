@@ -1,0 +1,12 @@
+{
+  "name": "solscope-solana-firewall",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SolScope — Live Solana Token-2022 Extension Auditor, Binary Wire Transaction Pre-Flight Firewall & Priority Fee Telemetry (Superteam Vietnam Build Station: Winter Challenge)",
+  "scripts": {
+    "serve": "node scripts/serve.mjs --port 8099",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "license": "MIT"
+}
